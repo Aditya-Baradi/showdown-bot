@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+
+# Auto-downloaded data (re-fetched from data.pkmn.cc on first run)
+.cache/
+
+# Regenerable training data (python eval/train_value_model.py generate N)
+models/selfplay_data.jsonl
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
